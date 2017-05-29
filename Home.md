@@ -1,10 +1,13 @@
 Welcome to the HebrewCalendarBots wiki!
 
-https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/
-https://blog.alana.cloud/lets-code-a-serverless-chatbot-for-facebook-messenger-8551c3ee7e6
-https://serverless.com/blog/building-a-facebook-messenger-chatbot-with-serverless/
+Serverless:
+* https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/
+* https://blog.alana.cloud/lets-code-a-serverless-chatbot-for-facebook-messenger-8551c3ee7e6
+* https://serverless.com/blog/building-a-facebook-messenger-chatbot-with-serverless/
 
-https://developers.facebook.com/docs/messenger-platform/guides/quick-start
-FB chat bot (java script) sample: https://github.com/constructor-igor/messenger-platform-samples
+FB:
+* https://developers.facebook.com/docs/messenger-platform/guides/quick-start
+* FB chat bot (java script) sample: https://github.com/constructor-igor/messenger-platform-samples
 
-**https://www.hebcal.com/home/category/developers**
+Hebrew Calendar:
+* https://www.hebcal.com/home/category/developers
