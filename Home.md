@@ -6,3 +6,5 @@ https://serverless.com/blog/building-a-facebook-messenger-chatbot-with-serverles
 
 https://developers.facebook.com/docs/messenger-platform/guides/quick-start
 FB chat bot (java script) sample: https://github.com/constructor-igor/messenger-platform-samples
+
+**https://www.hebcal.com/home/category/developers**
