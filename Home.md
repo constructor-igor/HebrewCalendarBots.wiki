@@ -11,3 +11,4 @@ FB:
 
 Hebrew Calendar:
 * https://www.hebcal.com/home/category/developers
+* http://www.kosherjava.com/
