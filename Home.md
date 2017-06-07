@@ -4,6 +4,7 @@ Serverless:
 * https://aws.amazon.com/blogs/compute/create-and-deploy-a-chat-bot-to-aws-lambda-in-five-minutes/
 * https://blog.alana.cloud/lets-code-a-serverless-chatbot-for-facebook-messenger-8551c3ee7e6
 * https://serverless.com/blog/building-a-facebook-messenger-chatbot-with-serverless/
+* http://blog.spotinst.com/2017/06/07/state-serverless-ecosystem/
 
 FB:
 * https://developers.facebook.com/docs/messenger-platform/guides/quick-start
