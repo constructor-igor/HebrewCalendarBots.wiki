@@ -16,3 +16,4 @@ Hebrew Calendar:
 
 Bot development:
 * https://hackernoon.com/how-i-made-a-food-recognizing-bot-for-telegram-and-why-it-doesnt-have-a-future-yet-c97d9c6e249b
+* https://engineering.riotgames.com/news/blitzcrank-bot
