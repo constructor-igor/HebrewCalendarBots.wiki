@@ -13,3 +13,6 @@ FB:
 Hebrew Calendar:
 * https://www.hebcal.com/home/category/developers
 * http://www.kosherjava.com/
+
+Bot development:
+* https://hackernoon.com/how-i-made-a-food-recognizing-bot-for-telegram-and-why-it-doesnt-have-a-future-yet-c97d9c6e249b
